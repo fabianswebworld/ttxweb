@@ -1,12 +1,12 @@
 <?php
 
 // ttxweb.php teletext document renderer
-// version: 1.10.1.848 (2026-11-28)
+// version: 1.10.2.856 (2026-11-30)
 // (c) 2023-2026 Fabian Schneider and Contributors - @fabianswebworld
 
 // GLOBAL DEFINITIONS
 
-const TTXWEB_VERSION = '1.10.1.848 (2026-11-28)';     // version string
+const TTXWEB_VERSION = '1.10.2.856 (2026-11-30)';     // version string
 
 // for user and template configuration see ttxweb_config.php
 

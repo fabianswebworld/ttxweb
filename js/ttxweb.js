@@ -1,5 +1,5 @@
 // ttxweb client-side scripts
-// version: 1.10.1.848 (2026-11-28)
+// version: 1.10.2.856 (2026-11-30)
 // documentation: https://github.com/fabianswebworld/ttxweb
 
 function ttxReadEnv(fromXhrRefresh) {

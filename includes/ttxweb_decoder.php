@@ -1,7 +1,7 @@
 <?php
 
 // ttxweb.php teletext document renderer
-// version: 1.10.1.848 (2026-11-28)
+// version: 1.10.2.856 (2026-11-30)
 // (c) 2023-2026 Fabian Schneider and Contributors - @fabianswebworld
 
 const EP1_HEADER_LENGTH = 6;
@@ -338,7 +338,8 @@ function parseTtiFile($ttiFilename, $level15, &$level1Data, &$x26Data, &$fileLan
         if (strncmp($trimmedLine, 'PS,', 3) === 0) {
             $psHex = trim(substr($trimmedLine, 3));
             if ($psHex !== '' && ctype_xdigit($psHex)) {
-                $psBits = (hexdec($psHex) >> 7) & 0x07;
+                $rawBits = (hexdec($psHex) >> 7) & 0x07;
+                $psBits = (($rawBits & 0x01) << 2) | ($rawBits & 0x02) | (($rawBits & 0x04) >> 2);
             }
             continue;
         }
