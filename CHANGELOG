@@ -1,3 +1,7 @@
+1.10.2.856
+
+- Fix: TTI file language detection (reading language bits of PS record) was broken for a number of languages
+
 1.10.1.848
 
 - Even more language codes are now recognized for the EP1 and AST file formats (e.g. Turkish)
